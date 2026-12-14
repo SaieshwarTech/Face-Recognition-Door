@@ -1,0 +1,13 @@
+Face Recognition Door Access
+============================
+
+   +-----------------+     +-------------------+     +------------------+
+   | Camera          | --> |      ESP32        | --> | Relay lock + Clo |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
